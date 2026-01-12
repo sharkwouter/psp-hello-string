@@ -38,10 +38,7 @@ int main(void)
 
   std::string hello = "Hello String";
 
-  while(1)
-  {
-    pspDebugScreenPrintf(hello.c_str());
-    sceKernelDelayThread(1000000);
-  }
+  pspDebugScreenPrintf(hello.c_str());
+  sceKernelDelayThread(1000000);
   return 0;
 }
